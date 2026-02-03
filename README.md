@@ -4,7 +4,7 @@ An intelligent, multimodal AI system designed to predict human readiness, stress
 
 ---
 
-## 🚀 Project Overview
+## 🚀 Project Overview 
 
 This project focuses on building an AI-powered decision-support system that evaluates human performance under stress. It combines reaction time analysis, physiological signals (like heart rate and HRV), and machine learning to estimate risk and readiness levels.
 
